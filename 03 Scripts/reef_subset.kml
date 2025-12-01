@@ -1,0 +1,1786 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="reef_subset" id="reef_subset">
+	<SimpleField name="latitude" type="float"></SimpleField>
+	<SimpleField name="longitude" type="float"></SimpleField>
+</Schema>
+<Folder><name>reef_subset</name>
+  <Placemark id="reef_subset.1">
+	<name>LOW ISLANDS REEF</name>
+	<name>145.566667</name>
+	<description>-16.383333</description>
+      <Point><coordinates>145.566667,-16.383333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.2">
+	<name>GREEN ISLAND REEF</name>
+	<name>145.98</name>
+	<description>-16.758333</description>
+      <Point><coordinates>145.98,-16.758333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.3">
+	<name>FITZROY ISLAND REEF</name>
+	<name>145.983333</name>
+	<description>-16.925</description>
+      <Point><coordinates>145.983333,-16.925</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.4">
+	<name>PICKERSGILL REEF</name>
+	<name>145.583333</name>
+	<description>-15.875</description>
+      <Point><coordinates>145.583333,-15.875</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.5">
+	<name>EVENING REEF</name>
+	<name>145.658333</name>
+	<description>-15.908333</description>
+      <Point><coordinates>145.658333,-15.908333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.6">
+	<name>MORNING REEF</name>
+	<name>145.666667</name>
+	<description>-15.975</description>
+      <Point><coordinates>145.666667,-15.975</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.7">
+	<name>16013A</name>
+	<name>145.791667</name>
+	<description>-16.013333</description>
+      <Point><coordinates>145.791667,-16.013333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.8">
+	<name>16013B</name>
+	<name>145.8</name>
+	<description>-16.013333</description>
+      <Point><coordinates>145.8,-16.013333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.9">
+	<name>16013C</name>
+	<name>145.803333</name>
+	<description>-16.03</description>
+      <Point><coordinates>145.803333,-16.03</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.10">
+	<name>MACKAY REEF</name>
+	<name>145.65</name>
+	<description>-16.05</description>
+      <Point><coordinates>145.65,-16.05</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.11">
+	<name>16017S</name>
+	<name>145.725</name>
+	<description>-16.083333</description>
+      <Point><coordinates>145.725,-16.083333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.12">
+	<name>UNDINE REEF (WEST)</name>
+	<name>145.666667</name>
+	<description>-16.125</description>
+      <Point><coordinates>145.666667,-16.125</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.13">
+	<name>RUDDER REEF</name>
+	<name>145.7</name>
+	<description>-16.2</description>
+      <Point><coordinates>145.7,-16.2</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.14">
+	<name>CHINAMAN REEF(16024)</name>
+	<name>145.8</name>
+	<description>-16.208333</description>
+      <Point><coordinates>145.8,-16.208333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.15">
+	<name>TONGUE (2)</name>
+	<name>145.816667</name>
+	<description>-16.316667</description>
+      <Point><coordinates>145.816667,-16.316667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.16">
+	<name>SAXON REEF</name>
+	<name>145.983333</name>
+	<description>-16.466667</description>
+      <Point><coordinates>145.983333,-16.466667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.17">
+	<name>PIXIE REEF</name>
+	<name>145.858333</name>
+	<description>-16.55</description>
+      <Point><coordinates>145.858333,-16.55</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.18">
+	<name>OYSTER REEF</name>
+	<name>145.933333</name>
+	<description>-16.633333</description>
+      <Point><coordinates>145.933333,-16.633333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.19">
+	<name>VLASOFF REEF</name>
+	<name>146</name>
+	<description>-16.65</description>
+      <Point><coordinates>146.0,-16.65</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.20">
+	<name>UPOLU REEF</name>
+	<name>145.933333</name>
+	<description>-16.675</description>
+      <Point><coordinates>145.933333,-16.675</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.21">
+	<name>HASTINGS REEF</name>
+	<name>146.016667</name>
+	<description>-16.516667</description>
+      <Point><coordinates>146.016667,-16.516667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.22">
+	<name>MICHAELMAS REEF</name>
+	<name>146.016667</name>
+	<description>-16.583333</description>
+      <Point><coordinates>146.016667,-16.583333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.23">
+	<name>ARLINGTON REEF</name>
+	<name>146.066667</name>
+	<description>-16.716667</description>
+      <Point><coordinates>146.066667,-16.716667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.24">
+	<name>THETFORD REEF</name>
+	<name>146.191667</name>
+	<description>-16.808333</description>
+      <Point><coordinates>146.191667,-16.808333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.25">
+	<name>RUBY REEF</name>
+	<name>145.783333</name>
+	<description>-15.75</description>
+      <Point><coordinates>145.783333,-15.75</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.26">
+	<name>ANDERSEN REEF</name>
+	<name>145.8</name>
+	<description>-15.791667</description>
+      <Point><coordinates>145.8,-15.791667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.27">
+	<name>RACHEL CARSON REEF</name>
+	<name>145.816667</name>
+	<description>-15.825</description>
+      <Point><coordinates>145.816667,-15.825</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.28">
+	<name>ESCAPE (1)</name>
+	<name>145.791667</name>
+	<description>-15.883333</description>
+      <Point><coordinates>145.791667,-15.883333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.29">
+	<name>AGINCOURT REEFS (NO 4)</name>
+	<name>145.816667</name>
+	<description>-15.95</description>
+      <Point><coordinates>145.816667,-15.95</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.30">
+	<name>AGINCOURT REEFS (NO 3)</name>
+	<name>145.825</name>
+	<description>-15.991667</description>
+      <Point><coordinates>145.825,-15.991667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.31">
+	<name>AGINCOURT REEFS (NO 1)</name>
+	<name>145.858333</name>
+	<description>-16.05</description>
+      <Point><coordinates>145.858333,-16.05</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.32">
+	<name>ST CRISPIN REEF</name>
+	<name>145.833333</name>
+	<description>-16.108333</description>
+      <Point><coordinates>145.833333,-16.108333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.33">
+	<name>OPAL (2)</name>
+	<name>145.891667</name>
+	<description>-16.216667</description>
+      <Point><coordinates>145.891667,-16.216667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.34">
+	<name>NORMAN REEF</name>
+	<name>146</name>
+	<description>-16.433333</description>
+      <Point><coordinates>146.0,-16.433333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.35">
+	<name>HOPE REEF(16058)</name>
+	<name>146.125</name>
+	<description>-16.53</description>
+      <Point><coordinates>146.125,-16.53</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.36">
+	<name>EUSTON REEF</name>
+	<name>146.25</name>
+	<description>-16.691667</description>
+      <Point><coordinates>146.25,-16.691667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.37">
+	<name>FLYNN REEF</name>
+	<name>146.275</name>
+	<description>-16.733333</description>
+      <Point><coordinates>146.275,-16.733333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.38">
+	<name>NORTH REEF (NORTH)</name>
+	<name>151.908333</name>
+	<description>-23.183333</description>
+      <Point><coordinates>151.908333,-23.183333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.39">
+	<name>BROOMFIELD REEF</name>
+	<name>151.941667</name>
+	<description>-23.275</description>
+      <Point><coordinates>151.941667,-23.275</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.40">
+	<name>WRECK ISLAND REEF</name>
+	<name>151.966667</name>
+	<description>-23.333333</description>
+      <Point><coordinates>151.966667,-23.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.41">
+	<name>ONE TREE REEF</name>
+	<name>152.066667</name>
+	<description>-23.5</description>
+      <Point><coordinates>152.066667,-23.5</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.42">
+	<name>ERSKINE REEF</name>
+	<name>151.775</name>
+	<description>-23.508333</description>
+      <Point><coordinates>151.775,-23.508333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.43">
+	<name>MAST HEAD REEF</name>
+	<name>151.733333</name>
+	<description>-23.541667</description>
+      <Point><coordinates>151.733333,-23.541667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.44">
+	<name>FITZROY REEF</name>
+	<name>152.158333</name>
+	<description>-23.625</description>
+      <Point><coordinates>152.158333,-23.625</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.45">
+	<name>BOULT REEF</name>
+	<name>152.266667</name>
+	<description>-23.758333</description>
+      <Point><coordinates>152.266667,-23.758333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.46">
+	<name>HOSKYN ISLANDS REEF</name>
+	<name>152.291667</name>
+	<description>-23.808333</description>
+      <Point><coordinates>152.291667,-23.808333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.47">
+	<name>FAIRFAX ISLANDS REEF</name>
+	<name>152.366667</name>
+	<description>-23.858333</description>
+      <Point><coordinates>152.366667,-23.858333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.48">
+	<name>LADY MUSGRAVE REEF</name>
+	<name>152.408333</name>
+	<description>-23.908333</description>
+      <Point><coordinates>152.408333,-23.908333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.49">
+	<name>BIRD ISLANDS REEF (NORTH)</name>
+	<name>143.083333</name>
+	<description>-11.766667</description>
+      <Point><coordinates>143.083333,-11.766667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.50">
+	<name>KAY REEF</name>
+	<name>143.283333</name>
+	<description>-12.233333</description>
+      <Point><coordinates>143.283333,-12.233333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.51">
+	<name>CURD REEF</name>
+	<name>143.55</name>
+	<description>-12.591667</description>
+      <Point><coordinates>143.55,-12.591667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.52">
+	<name>MCSWEENEY REEF</name>
+	<name>143.251</name>
+	<description>-11.0275</description>
+      <Point><coordinates>143.251,-11.0275</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.53">
+	<name>MONSOON REEF</name>
+	<name>143.258333</name>
+	<description>-11.133333</description>
+      <Point><coordinates>143.258333,-11.133333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.54">
+	<name>11049S</name>
+	<name>143.333333</name>
+	<description>-11.358333</description>
+      <Point><coordinates>143.333333,-11.358333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.55">
+	<name>11162S</name>
+	<name>143.291667</name>
+	<description>-11.6</description>
+      <Point><coordinates>143.291667,-11.6</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.56">
+	<name>SIR CHARLES HARDY ISLANDS (1)</name>
+	<name>143.466667</name>
+	<description>-11.908333</description>
+      <Point><coordinates>143.466667,-11.908333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.57">
+	<name>SIR CHARLES HARDY ISLANDS (2)</name>
+	<name>143.466667</name>
+	<description>-11.908333</description>
+      <Point><coordinates>143.466667,-11.908333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.58">
+	<name>PEARSON REEF</name>
+	<name>143.716667</name>
+	<description>-11.566667</description>
+      <Point><coordinates>143.716667,-11.566667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.59">
+	<name>MIDDLE BANKS (2)</name>
+	<name>143.651667</name>
+	<description>-11.763333</description>
+      <Point><coordinates>143.651667,-11.763333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.60">
+	<name>MIDDLE BANKS B (3)</name>
+	<name>143.658333</name>
+	<description>-11.771667</description>
+      <Point><coordinates>143.658333,-11.771667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.61">
+	<name>ASHMORE BANKS (1)</name>
+	<name>143.629333</name>
+	<description>-11.885167</description>
+      <Point><coordinates>143.629333,-11.885167</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.62">
+	<name>ASHMORE BANKS (2)</name>
+	<name>143.709833</name>
+	<description>-11.88</description>
+      <Point><coordinates>143.709833,-11.88</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.63">
+	<name>ASHMORE BANKS (3)</name>
+	<name>143.688167</name>
+	<description>-11.926667</description>
+      <Point><coordinates>143.688167,-11.926667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.64">
+	<name>FORBES ISLANDS REEF</name>
+	<name>143.408333</name>
+	<description>-12.291667</description>
+      <Point><coordinates>143.408333,-12.291667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.65">
+	<name>QUOIN REEF(12027)</name>
+	<name>143.533333</name>
+	<description>-12.4</description>
+      <Point><coordinates>143.533333,-12.4</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.66">
+	<name>RAINE REEF</name>
+	<name>144.025</name>
+	<description>-11.6</description>
+      <Point><coordinates>144.025,-11.6</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.67">
+	<name>MANTIS REEF</name>
+	<name>143.891667</name>
+	<description>-12.275</description>
+      <Point><coordinates>143.891667,-12.275</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.68">
+	<name>LAGOON REEF</name>
+	<name>143.741667</name>
+	<description>-12.391667</description>
+      <Point><coordinates>143.741667,-12.391667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.69">
+	<name>12071S</name>
+	<name>143.75</name>
+	<description>-12.483333</description>
+      <Point><coordinates>143.75,-12.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.70">
+	<name>SECOND SMALL REEF</name>
+	<name>143.775</name>
+	<description>-12.566667</description>
+      <Point><coordinates>143.775,-12.566667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.71">
+	<name>LOG REEF (SOUTH)</name>
+	<name>143.841667</name>
+	<description>-12.675</description>
+      <Point><coordinates>143.841667,-12.675</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.72">
+	<name>HOUGHTON REEF</name>
+	<name>144.975</name>
+	<description>-14.525</description>
+      <Point><coordinates>144.975,-14.525</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.73">
+	<name>COQUET REEF(14097)</name>
+	<name>144.991667</name>
+	<description>-14.541667</description>
+      <Point><coordinates>144.991667,-14.541667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.74">
+	<name>TURTLE GROUP REEF (NO 2)</name>
+	<name>145.2</name>
+	<description>-14.736667</description>
+      <Point><coordinates>145.2,-14.736667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.75">
+	<name>MARTIN REEF(14123)</name>
+	<name>145.358333</name>
+	<description>-14.766667</description>
+      <Point><coordinates>145.358333,-14.766667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.76">
+	<name>LINNET REEF</name>
+	<name>145.341667</name>
+	<description>-14.783333</description>
+      <Point><coordinates>145.341667,-14.783333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.77">
+	<name>TWO ISLANDS REEF</name>
+	<name>145.441667</name>
+	<description>-15.025</description>
+      <Point><coordinates>145.441667,-15.025</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.78">
+	<name>THREE ISLANDS REEF</name>
+	<name>145.425</name>
+	<description>-15.116667</description>
+      <Point><coordinates>145.425,-15.116667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.79">
+	<name>BOULDER REEF</name>
+	<name>145.425</name>
+	<description>-15.416667</description>
+      <Point><coordinates>145.425,-15.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.80">
+	<name>EGRET REEF</name>
+	<name>145.416667</name>
+	<description>-15.475</description>
+      <Point><coordinates>145.416667,-15.475</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.81">
+	<name>STAPLETON REEF</name>
+	<name>144.858333</name>
+	<description>-14.325</description>
+      <Point><coordinates>144.858333,-14.325</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.82">
+	<name>14056S</name>
+	<name>144.958333</name>
+	<description>-14.325</description>
+      <Point><coordinates>144.958333,-14.325</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.83">
+	<name>SWITZER REEF</name>
+	<name>144.758333</name>
+	<description>-14.358333</description>
+      <Point><coordinates>144.758333,-14.358333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.84">
+	<name>INGRAM-BEANLEY REEF</name>
+	<name>144.891667</name>
+	<description>-14.425</description>
+      <Point><coordinates>144.891667,-14.425</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.85">
+	<name>FLY REEF</name>
+	<name>145.158333</name>
+	<description>-14.5</description>
+      <Point><coordinates>145.158333,-14.5</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.86">
+	<name>MACGILLIVRAY REEF</name>
+	<name>145.491667</name>
+	<description>-14.65</description>
+      <Point><coordinates>145.491667,-14.65</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.87">
+	<name>NYMPH REEF</name>
+	<name>145.25</name>
+	<description>-14.658333</description>
+      <Point><coordinates>145.25,-14.658333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.88">
+	<name>LIZARD ISLAND</name>
+	<name>145.466667</name>
+	<description>-14.675</description>
+      <Point><coordinates>145.466667,-14.675</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.89">
+	<name>EYRIE REEF</name>
+	<name>145.375</name>
+	<description>-14.716667</description>
+      <Point><coordinates>145.375,-14.716667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.90">
+	<name>14133S</name>
+	<name>145.516667</name>
+	<description>-14.916667</description>
+      <Point><coordinates>145.516667,-14.916667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.91">
+	<name>EYE REEF</name>
+	<name>145.475</name>
+	<description>-14.891667</description>
+      <Point><coordinates>145.475,-14.891667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.92">
+	<name>HELSDON REEF</name>
+	<name>145.491667</name>
+	<description>-14.95</description>
+      <Point><coordinates>145.491667,-14.95</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.93">
+	<name>NORTH DIRECTION REEF</name>
+	<name>145.508333</name>
+	<description>-14.741667</description>
+      <Point><coordinates>145.508333,-14.741667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.94">
+	<name>SOUTH DIRECTION REEF (NORTH)</name>
+	<name>145.525</name>
+	<description>-14.825</description>
+      <Point><coordinates>145.525,-14.825</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.95">
+	<name>FORRESTER REEF</name>
+	<name>145.5</name>
+	<description>-15.166667</description>
+      <Point><coordinates>145.5,-15.166667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.96">
+	<name>PASCO REEF</name>
+	<name>145.533333</name>
+	<description>-15.05</description>
+      <Point><coordinates>145.533333,-15.05</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.97">
+	<name>LONG REEF(15019)</name>
+	<name>145.566667</name>
+	<description>-15.05</description>
+      <Point><coordinates>145.566667,-15.05</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.98">
+	<name>15022S</name>
+	<name>145.625</name>
+	<description>-15.1</description>
+      <Point><coordinates>145.625,-15.1</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.99">
+	<name>MACKAY REEFS</name>
+	<name>145.575</name>
+	<description>-15.15</description>
+      <Point><coordinates>145.575,-15.15</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.100">
+	<name>MARX REEF</name>
+	<name>145.616667</name>
+	<description>-15.2</description>
+      <Point><coordinates>145.616667,-15.2</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.101">
+	<name>STARTLE (EAST)</name>
+	<name>145.55</name>
+	<description>-15.208333</description>
+      <Point><coordinates>145.55,-15.208333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.102">
+	<name>SWINGER REEF</name>
+	<name>145.533333</name>
+	<description>-15.241667</description>
+      <Point><coordinates>145.533333,-15.241667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.103">
+	<name>15047S</name>
+	<name>145.683333</name>
+	<description>-15.466667</description>
+      <Point><coordinates>145.683333,-15.466667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.104">
+	<name>ROCKY ISLAND REEF(15054)</name>
+	<name>145.336667</name>
+	<description>-15.603333</description>
+      <Point><coordinates>145.336667,-15.603333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.105">
+	<name>15077S</name>
+	<name>145.65</name>
+	<description>-15.558333</description>
+      <Point><coordinates>145.65,-15.558333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.106">
+	<name>ROSSER REEF</name>
+	<name>145.516667</name>
+	<description>-15.616667</description>
+      <Point><coordinates>145.516667,-15.616667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.107">
+	<name>IRENE REEF</name>
+	<name>145.716667</name>
+	<description>-15.65</description>
+      <Point><coordinates>145.716667,-15.65</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.108">
+	<name>ENDEAVOUR REEF</name>
+	<name>145.583333</name>
+	<description>-15.783333</description>
+      <Point><coordinates>145.583333,-15.783333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.109">
+	<name>14075S</name>
+	<name>145.175</name>
+	<description>-14.283333</description>
+      <Point><coordinates>145.175,-14.283333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.110">
+	<name>HILDER REEF</name>
+	<name>145.408333</name>
+	<description>-14.441667</description>
+      <Point><coordinates>145.408333,-14.441667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.111">
+	<name>CARTER REEF</name>
+	<name>145.583333</name>
+	<description>-14.55</description>
+      <Point><coordinates>145.583333,-14.55</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.112">
+	<name>YONGE REEF</name>
+	<name>145.625</name>
+	<description>-14.6</description>
+      <Point><coordinates>145.625,-14.6</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.113">
+	<name>NO NAME REEF</name>
+	<name>145.65</name>
+	<description>-14.65</description>
+      <Point><coordinates>145.65,-14.65</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.114">
+	<name>NO 10 PATCHES (NO 2)</name>
+	<name>145.683333</name>
+	<description>-14.933333</description>
+      <Point><coordinates>145.683333,-14.933333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.115">
+	<name>RIBBON NO 9 REEF</name>
+	<name>145.708333</name>
+	<description>-14.991667</description>
+      <Point><coordinates>145.708333,-14.991667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.116">
+	<name>15023S</name>
+	<name>145.666667</name>
+	<description>-15.1</description>
+      <Point><coordinates>145.666667,-15.1</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.117">
+	<name>HARRIER REEF</name>
+	<name>145.691667</name>
+	<description>-15.133333</description>
+      <Point><coordinates>145.691667,-15.133333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.118">
+	<name>RIBBON NO 6 REEF</name>
+	<name>145.75</name>
+	<description>-15.283333</description>
+      <Point><coordinates>145.75,-15.283333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.119">
+	<name>15034S</name>
+	<name>145.766667</name>
+	<description>-15.316667</description>
+      <Point><coordinates>145.766667,-15.316667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.120">
+	<name>15037S</name>
+	<name>145.75</name>
+	<description>-15.333333</description>
+      <Point><coordinates>145.75,-15.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.121">
+	<name>RIBBON NO 3 REEF</name>
+	<name>145.8</name>
+	<description>-15.483333</description>
+      <Point><coordinates>145.8,-15.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.122">
+	<name>RIBBON NO 1 REEF</name>
+	<name>145.8</name>
+	<description>-15.608333</description>
+      <Point><coordinates>145.8,-15.608333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.123">
+	<name>LENA REEF</name>
+	<name>145.8</name>
+	<description>-15.65</description>
+      <Point><coordinates>145.8,-15.65</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.124">
+	<name>HOLBOURNE ISLAND REEF</name>
+	<name>148.358333</name>
+	<description>-19.716667</description>
+      <Point><coordinates>148.358333,-19.716667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.125">
+	<name>SHRIMP REEF</name>
+	<name>148.083333</name>
+	<description>-18.95</description>
+      <Point><coordinates>148.083333,-18.95</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.126">
+	<name>BOWDEN REEF</name>
+	<name>147.933333</name>
+	<description>-19.033333</description>
+      <Point><coordinates>147.933333,-19.033333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.127">
+	<name>SHELL REEF</name>
+	<name>148.183333</name>
+	<description>-19.066667</description>
+      <Point><coordinates>148.183333,-19.066667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.128">
+	<name>FAITH REEF</name>
+	<name>148.35</name>
+	<description>-19.283333</description>
+      <Point><coordinates>148.35,-19.283333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.129">
+	<name>STANLEY REEF</name>
+	<name>148.083333</name>
+	<description>-19.3</description>
+      <Point><coordinates>148.083333,-19.3</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.130">
+	<name>HOPE REEF(19046)</name>
+	<name>148.433333</name>
+	<description>-19.325</description>
+      <Point><coordinates>148.433333,-19.325</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.131">
+	<name>CHARITY REEF</name>
+	<name>148.333333</name>
+	<description>-19.366667</description>
+      <Point><coordinates>148.333333,-19.366667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.132">
+	<name>KANGAROO REEF (EAST)</name>
+	<name>148.625</name>
+	<description>-19.25</description>
+      <Point><coordinates>148.625,-19.25</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.133">
+	<name>KANGAROO REEF (WEST)</name>
+	<name>148.55</name>
+	<description>-19.258333</description>
+      <Point><coordinates>148.55,-19.258333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.134">
+	<name>SHOWERS REEF</name>
+	<name>148.908333</name>
+	<description>-19.491667</description>
+      <Point><coordinates>148.908333,-19.491667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.135">
+	<name>ELIZABETH REEF</name>
+	<name>149.05</name>
+	<description>-19.333333</description>
+      <Point><coordinates>149.05,-19.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.136">
+	<name>WANSFELL REEF</name>
+	<name>149.116667</name>
+	<description>-19.508333</description>
+      <Point><coordinates>149.116667,-19.508333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.137">
+	<name>VIPER REEF</name>
+	<name>148.141667</name>
+	<description>-18.866667</description>
+      <Point><coordinates>148.141667,-18.866667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.138">
+	<name>JAGUAR REEF</name>
+	<name>148.425</name>
+	<description>-18.983333</description>
+      <Point><coordinates>148.425,-18.983333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.139">
+	<name>JACQUELINE REEF</name>
+	<name>148.9</name>
+	<description>-19.216667</description>
+      <Point><coordinates>148.9,-19.216667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.140">
+	<name>NORMANBY-MABEL REEF</name>
+	<name>146.083333</name>
+	<description>-17.208333</description>
+      <Point><coordinates>146.083333,-17.208333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.141">
+	<name>JESSIE-KENT REEF</name>
+	<name>146.175</name>
+	<description>-17.676667</description>
+      <Point><coordinates>146.175,-17.676667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.142">
+	<name>HUTCHISON REEF</name>
+	<name>146.166667</name>
+	<description>-17.675</description>
+      <Point><coordinates>146.166667,-17.675</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.143">
+	<name>MILLN REEF</name>
+	<name>146.275</name>
+	<description>-16.791667</description>
+      <Point><coordinates>146.275,-16.791667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.144">
+	<name>MOORE REEF</name>
+	<name>146.233333</name>
+	<description>-16.866667</description>
+      <Point><coordinates>146.233333,-16.866667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.145">
+	<name>SCOTT REEF</name>
+	<name>146.183333</name>
+	<description>-17.075</description>
+      <Point><coordinates>146.183333,-17.075</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.146">
+	<name>FLORA REEF</name>
+	<name>146.291667</name>
+	<description>-17.183333</description>
+      <Point><coordinates>146.291667,-17.183333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.147">
+	<name>COATES REEF</name>
+	<name>146.366667</name>
+	<description>-17.2</description>
+      <Point><coordinates>146.366667,-17.2</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.148">
+	<name>MCCULLOCH</name>
+	<name>146.45</name>
+	<description>-17.283333</description>
+      <Point><coordinates>146.45,-17.283333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.149">
+	<name>PEART REEF</name>
+	<name>146.391667</name>
+	<description>-17.483333</description>
+      <Point><coordinates>146.391667,-17.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.150">
+	<name>FEATHER REEF</name>
+	<name>146.383333</name>
+	<description>-17.533333</description>
+      <Point><coordinates>146.383333,-17.533333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.151">
+	<name>ELLISON REEF</name>
+	<name>146.4</name>
+	<description>-17.725</description>
+      <Point><coordinates>146.4,-17.725</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.152">
+	<name>BEAVER REEF</name>
+	<name>146.483333</name>
+	<description>-17.85</description>
+      <Point><coordinates>146.483333,-17.85</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.153">
+	<name>FARQUHARSON REEF (NO 1)</name>
+	<name>146.516667</name>
+	<description>-17.783333</description>
+      <Point><coordinates>146.516667,-17.783333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.154">
+	<name>TAYLOR REEF</name>
+	<name>146.55</name>
+	<description>-17.833333</description>
+      <Point><coordinates>146.55,-17.833333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.155">
+	<name>NOGGIN REEF</name>
+	<name>146.466667</name>
+	<description>-17.133333</description>
+      <Point><coordinates>146.466667,-17.133333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.156">
+	<name>HEDLEY REEF</name>
+	<name>146.483333</name>
+	<description>-17.233333</description>
+      <Point><coordinates>146.483333,-17.233333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.157">
+	<name>WARDLE REEF</name>
+	<name>146.541667</name>
+	<description>-17.45</description>
+      <Point><coordinates>146.541667,-17.45</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.158">
+	<name>GILBEY REEF</name>
+	<name>146.583333</name>
+	<description>-17.583333</description>
+      <Point><coordinates>146.583333,-17.583333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.159">
+	<name>POTTER REEF (NO 1)</name>
+	<name>146.55</name>
+	<description>-17.7</description>
+      <Point><coordinates>146.55,-17.7</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.160">
+	<name>MOSS REEF</name>
+	<name>146.8</name>
+	<description>-17.95</description>
+      <Point><coordinates>146.8,-17.95</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.161">
+	<name>OSBORNE REEF</name>
+	<name>143.625</name>
+	<description>-13.041667</description>
+      <Point><coordinates>143.625,-13.041667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.162">
+	<name>FIFE REEF</name>
+	<name>143.725</name>
+	<description>-13.658333</description>
+      <Point><coordinates>143.725,-13.658333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.163">
+	<name>PELICAN ISLAND REEF(13107)</name>
+	<name>143.841667</name>
+	<description>-13.916667</description>
+      <Point><coordinates>143.841667,-13.916667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.164">
+	<name>CLACK REEF</name>
+	<name>144.241667</name>
+	<description>-14.066667</description>
+      <Point><coordinates>144.241667,-14.066667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.165">
+	<name>CELEBRATION REEF</name>
+	<name>143.691667</name>
+	<description>-13.275</description>
+      <Point><coordinates>143.691667,-13.275</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.166">
+	<name>BLANCHARD REEF</name>
+	<name>143.75</name>
+	<description>-13.416667</description>
+      <Point><coordinates>143.75,-13.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.167">
+	<name>13063S</name>
+	<name>143.816667</name>
+	<description>-13.416667</description>
+      <Point><coordinates>143.816667,-13.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.168">
+	<name>MORRIS ISLAND REEF</name>
+	<name>143.733333</name>
+	<description>-13.483333</description>
+      <Point><coordinates>143.733333,-13.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.169">
+	<name>OGILVIE REEF</name>
+	<name>143.791667</name>
+	<description>-13.541667</description>
+      <Point><coordinates>143.791667,-13.541667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.170">
+	<name>MAGPIE REEF</name>
+	<name>143.833333</name>
+	<description>-13.775</description>
+      <Point><coordinates>143.833333,-13.775</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.171">
+	<name>13093A</name>
+	<name>143.991667</name>
+	<description>-13.758333</description>
+      <Point><coordinates>143.991667,-13.758333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.172">
+	<name>HEDGE REEF</name>
+	<name>143.958333</name>
+	<description>-13.908333</description>
+      <Point><coordinates>143.958333,-13.908333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.173">
+	<name>13124S</name>
+	<name>144.091667</name>
+	<description>-13.866667</description>
+      <Point><coordinates>144.091667,-13.866667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.174">
+	<name>GRUB REEF(14003)</name>
+	<name>143.991667</name>
+	<description>-14.008333</description>
+      <Point><coordinates>143.991667,-14.008333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.175">
+	<name>CORBETT REEF</name>
+	<name>144.108333</name>
+	<description>-14</description>
+      <Point><coordinates>144.108333,-14</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.176">
+	<name>13040S</name>
+	<name>143.941667</name>
+	<description>-13.266667</description>
+      <Point><coordinates>143.941667,-13.266667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.177">
+	<name>SAND BANK NO 8 REEF</name>
+	<name>143.958333</name>
+	<description>-13.358333</description>
+      <Point><coordinates>143.958333,-13.358333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.178">
+	<name>CREECH REEF (NORTH)</name>
+	<name>144.108333</name>
+	<description>-13.625</description>
+      <Point><coordinates>144.108333,-13.625</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.179">
+	<name>13121S</name>
+	<name>144.266667</name>
+	<description>-13.783333</description>
+      <Point><coordinates>144.266667,-13.783333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.180">
+	<name>RODDA REEF</name>
+	<name>144.366667</name>
+	<description>-13.925</description>
+      <Point><coordinates>144.366667,-13.925</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.181">
+	<name>DAVIE REEF</name>
+	<name>144.458333</name>
+	<description>-13.975</description>
+      <Point><coordinates>144.458333,-13.975</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.182">
+	<name>TYDEMAN REEF</name>
+	<name>144.516667</name>
+	<description>-13.983333</description>
+      <Point><coordinates>144.516667,-13.983333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.183">
+	<name>SAND BANK NO 1 REEF</name>
+	<name>144.916667</name>
+	<description>-14.191667</description>
+      <Point><coordinates>144.916667,-14.191667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.184">
+	<name>PRUDHOE ISLAND REEF</name>
+	<name>149.691667</name>
+	<description>-21.333333</description>
+      <Point><coordinates>149.691667,-21.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.185">
+	<name>KNIGHT REEF</name>
+	<name>149.708333</name>
+	<description>-21.45</description>
+      <Point><coordinates>149.708333,-21.45</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.186">
+	<name>TEMPLE ISLAND REEF</name>
+	<name>149.483333</name>
+	<description>-21.608333</description>
+      <Point><coordinates>149.483333,-21.608333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.187">
+	<name>CURLEW REEF</name>
+	<name>149.783333</name>
+	<description>-21.6</description>
+      <Point><coordinates>149.783333,-21.6</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.188">
+	<name>TEMPLE SHOAL</name>
+	<name>149.5</name>
+	<description>-21.6</description>
+      <Point><coordinates>149.5,-21.6</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.189">
+	<name>PINE PEAK REEF</name>
+	<name>150.258333</name>
+	<description>-21.516667</description>
+      <Point><coordinates>150.258333,-21.516667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.190">
+	<name>CONDER REEF</name>
+	<name>150.2</name>
+	<description>-19.916667</description>
+      <Point><coordinates>150.2,-19.916667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.191">
+	<name>EDGELL REEFS (NO 5)</name>
+	<name>149.941667</name>
+	<description>-20.141667</description>
+      <Point><coordinates>149.941667,-20.141667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.192">
+	<name>CANNAN REEF</name>
+	<name>150.141667</name>
+	<description>-20.483333</description>
+      <Point><coordinates>150.141667,-20.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.193">
+	<name>PACKER REEFS</name>
+	<name>150.208333</name>
+	<description>-20.483333</description>
+      <Point><coordinates>150.208333,-20.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.194">
+	<name>CREDLIN REEFS (EAST)</name>
+	<name>149.95</name>
+	<description>-20.541667</description>
+      <Point><coordinates>149.95,-20.541667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.195">
+	<name>CREAL REEF</name>
+	<name>150.383333</name>
+	<description>-20.533333</description>
+      <Point><coordinates>150.383333,-20.533333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.196">
+	<name>BRIGGS REEF (NO 4)</name>
+	<name>150.4515</name>
+	<description>-20.683833</description>
+      <Point><coordinates>150.4515,-20.683833</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.197">
+	<name>TERN REEF(20309)</name>
+	<name>150.033333</name>
+	<description>-20.908333</description>
+      <Point><coordinates>150.033333,-20.908333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.198">
+	<name>20348S</name>
+	<name>150.958333</name>
+	<description>-20.891667</description>
+      <Point><coordinates>150.958333,-20.891667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.199">
+	<name>POMPEY REEF (NO 1)</name>
+	<name>150.533333</name>
+	<description>-20.941667</description>
+      <Point><coordinates>150.533333,-20.941667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.200">
+	<name>POMPEY REEF (NO 2)</name>
+	<name>150.525</name>
+	<description>-20.991667</description>
+      <Point><coordinates>150.525,-20.991667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.201">
+	<name>20353S</name>
+	<name>150.916667</name>
+	<description>-20.966667</description>
+      <Point><coordinates>150.916667,-20.966667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.202">
+	<name>20354S</name>
+	<name>150.95</name>
+	<description>-20.975</description>
+      <Point><coordinates>150.95,-20.975</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.203">
+	<name>PENRITH REEF</name>
+	<name>149.9</name>
+	<description>-21.016667</description>
+      <Point><coordinates>149.9,-21.016667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.204">
+	<name>21060S</name>
+	<name>150.608333</name>
+	<description>-21.016667</description>
+      <Point><coordinates>150.608333,-21.016667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.205">
+	<name>21062S</name>
+	<name>150.866667</name>
+	<description>-21.033333</description>
+      <Point><coordinates>150.866667,-21.033333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.206">
+	<name>21064S</name>
+	<name>150.775</name>
+	<description>-21.058333</description>
+      <Point><coordinates>150.775,-21.058333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.207">
+	<name>21074S</name>
+	<name>150.85</name>
+	<description>-21.158333</description>
+      <Point><coordinates>150.85,-21.158333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.208">
+	<name>21104S</name>
+	<name>151.241667</name>
+	<description>-21.1</description>
+      <Point><coordinates>151.241667,-21.1</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.209">
+	<name>21137S</name>
+	<name>151.416667</name>
+	<description>-21.4</description>
+      <Point><coordinates>151.416667,-21.4</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.210">
+	<name>21139S</name>
+	<name>151.475</name>
+	<description>-21.475</description>
+      <Point><coordinates>151.475,-21.475</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.211">
+	<name>21140S</name>
+	<name>151.283333</name>
+	<description>-21.483333</description>
+      <Point><coordinates>151.283333,-21.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.212">
+	<name>21187S</name>
+	<name>151.641667</name>
+	<description>-21.416667</description>
+      <Point><coordinates>151.641667,-21.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.213">
+	<name>21591S</name>
+	<name>150.373</name>
+	<description>-21.025833</description>
+      <Point><coordinates>150.373,-21.025833</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.214">
+	<name>BEN REEF</name>
+	<name>150.325</name>
+	<description>-20.008333</description>
+      <Point><coordinates>150.325,-20.008333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.215">
+	<name>21179S</name>
+	<name>151.725</name>
+	<description>-21.35</description>
+      <Point><coordinates>151.725,-21.35</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.216">
+	<name>21186S</name>
+	<name>151.791667</name>
+	<description>-21.416667</description>
+      <Point><coordinates>151.791667,-21.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.217">
+	<name>21217S</name>
+	<name>152.466667</name>
+	<description>-21.125</description>
+      <Point><coordinates>152.466667,-21.125</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.218">
+	<name>21219S</name>
+	<name>152.183333</name>
+	<description>-21.141667</description>
+      <Point><coordinates>152.183333,-21.141667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.219">
+	<name>LAVERS REEF</name>
+	<name>152.016667</name>
+	<description>-21.216667</description>
+      <Point><coordinates>152.016667,-21.216667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.220">
+	<name>CENTENERY REEF</name>
+	<name>152.333333</name>
+	<description>-21.283333</description>
+      <Point><coordinates>152.333333,-21.283333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.221">
+	<name>21245S</name>
+	<name>152.441667</name>
+	<description>-21.308333</description>
+      <Point><coordinates>152.441667,-21.308333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.222">
+	<name>21278S</name>
+	<name>152.55</name>
+	<description>-21.108333</description>
+      <Point><coordinates>152.55,-21.108333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.223">
+	<name>21286S</name>
+	<name>152.516667</name>
+	<description>-21.175</description>
+      <Point><coordinates>152.516667,-21.175</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.224">
+	<name>21450S</name>
+	<name>151.625</name>
+	<description>-21.633333</description>
+      <Point><coordinates>151.625,-21.633333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.225">
+	<name>21467S</name>
+	<name>151.925</name>
+	<description>-21.883333</description>
+      <Point><coordinates>151.925,-21.883333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.226">
+	<name>THOMAS REEF(21497)</name>
+	<name>152.341667</name>
+	<description>-21.666667</description>
+      <Point><coordinates>152.341667,-21.666667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.227">
+	<name>RECREATION REEF</name>
+	<name>152.441667</name>
+	<description>-21.683333</description>
+      <Point><coordinates>152.441667,-21.683333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.228">
+	<name>FRIGATE REEF</name>
+	<name>152.425</name>
+	<description>-21.733333</description>
+      <Point><coordinates>152.425,-21.733333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.229">
+	<name>21529S</name>
+	<name>152.175</name>
+	<description>-21.866667</description>
+      <Point><coordinates>152.175,-21.866667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.230">
+	<name>21550S</name>
+	<name>152.316667</name>
+	<description>-21.958333</description>
+      <Point><coordinates>152.316667,-21.958333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.231">
+	<name>GANNETT CAY REEF</name>
+	<name>152.475</name>
+	<description>-21.983333</description>
+      <Point><coordinates>152.475,-21.983333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.232">
+	<name>21557S1</name>
+	<name>152.458333</name>
+	<description>-21.983333</description>
+      <Point><coordinates>152.458333,-21.983333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.233">
+	<name>SMALL LAGOON REEF</name>
+	<name>152.508333</name>
+	<description>-21.875</description>
+      <Point><coordinates>152.508333,-21.875</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.234">
+	<name>CENTRAL REEF</name>
+	<name>152.516667</name>
+	<description>-21.925</description>
+      <Point><coordinates>152.516667,-21.925</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.235">
+	<name>JENKINS REEF</name>
+	<name>152.6</name>
+	<description>-21.958333</description>
+      <Point><coordinates>152.6,-21.958333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.236">
+	<name>WADE REEF</name>
+	<name>152.65</name>
+	<description>-21.983333</description>
+      <Point><coordinates>152.65,-21.983333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.237">
+	<name>22084S</name>
+	<name>152.458333</name>
+	<description>-22</description>
+      <Point><coordinates>152.458333,-22</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.238">
+	<name>SNAKE (22088)</name>
+	<name>152.15</name>
+	<description>-22.025</description>
+      <Point><coordinates>152.15,-22.025</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.239">
+	<name>CHINAMAN REEF(22102)</name>
+	<name>152.658333</name>
+	<description>-22.008333</description>
+      <Point><coordinates>152.658333,-22.008333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.240">
+	<name>HORSESHOE</name>
+	<name>152.591667</name>
+	<description>-22.033333</description>
+      <Point><coordinates>152.591667,-22.033333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.241">
+	<name>22112S</name>
+	<name>152.591667</name>
+	<description>-22.083333</description>
+      <Point><coordinates>152.591667,-22.083333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.242">
+	<name>22118S</name>
+	<name>152.625</name>
+	<description>-22.125</description>
+      <Point><coordinates>152.625,-22.125</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.243">
+	<name>22144S</name>
+	<name>152.666667</name>
+	<description>-22.333333</description>
+      <Point><coordinates>152.666667,-22.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.244">
+	<name>21296S</name>
+	<name>152.55</name>
+	<description>-21.341667</description>
+      <Point><coordinates>152.55,-21.341667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.245">
+	<name>21302S</name>
+	<name>152.575</name>
+	<description>-21.433333</description>
+      <Point><coordinates>152.575,-21.433333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.246">
+	<name>EAST CAY REEF</name>
+	<name>152.558333</name>
+	<description>-21.491667</description>
+      <Point><coordinates>152.558333,-21.491667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.247">
+	<name>21558S</name>
+	<name>152.541667</name>
+	<description>-21.558333</description>
+      <Point><coordinates>152.541667,-21.558333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.248">
+	<name>TURNER REEF</name>
+	<name>152.558333</name>
+	<description>-21.725</description>
+      <Point><coordinates>152.558333,-21.725</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.249">
+	<name>21583S</name>
+	<name>152.655</name>
+	<description>-21.941667</description>
+      <Point><coordinates>152.655,-21.941667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.250">
+	<name>FANTOME (EUMILLI) ISLAND REEF</name>
+	<name>146.516667</name>
+	<description>-18.675</description>
+      <Point><coordinates>146.516667,-18.675</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.251">
+	<name>HAVANNAH REEF</name>
+	<name>146.541667</name>
+	<description>-18.85</description>
+      <Point><coordinates>146.541667,-18.85</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.252">
+	<name>18025S</name>
+	<name>146.908333</name>
+	<description>-18.266667</description>
+      <Point><coordinates>146.908333,-18.266667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.253">
+	<name>18026S</name>
+	<name>146.741667</name>
+	<description>-18.333333</description>
+      <Point><coordinates>146.741667,-18.333333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.254">
+	<name>BRAMBLE REEF</name>
+	<name>146.708333</name>
+	<description>-18.416667</description>
+      <Point><coordinates>146.708333,-18.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.255">
+	<name>KELSO REEF</name>
+	<name>146.991667</name>
+	<description>-18.441667</description>
+      <Point><coordinates>146.991667,-18.441667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.256">
+	<name>LITTLE KELSO REEF</name>
+	<name>147</name>
+	<description>-18.475</description>
+      <Point><coordinates>147.0,-18.475</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.257">
+	<name>RIB REEF</name>
+	<name>146.883333</name>
+	<description>-18.483333</description>
+      <Point><coordinates>146.883333,-18.483333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.258">
+	<name>ROXBURGH REEF</name>
+	<name>147.066667</name>
+	<description>-18.433333</description>
+      <Point><coordinates>147.066667,-18.433333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.259">
+	<name>FORE AND AFT REEF</name>
+	<name>147.033333</name>
+	<description>-18.5</description>
+      <Point><coordinates>147.033333,-18.5</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.260">
+	<name>HOPKINSON REEF</name>
+	<name>147.191667</name>
+	<description>-18.558333</description>
+      <Point><coordinates>147.191667,-18.558333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.261">
+	<name>YANKEE REEF</name>
+	<name>147.491667</name>
+	<description>-18.566667</description>
+      <Point><coordinates>147.491667,-18.566667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.262">
+	<name>JOHN BREWER REEF</name>
+	<name>147.058333</name>
+	<description>-18.633333</description>
+      <Point><coordinates>147.058333,-18.633333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.263">
+	<name>HELIX REEF</name>
+	<name>147.3</name>
+	<description>-18.633333</description>
+      <Point><coordinates>147.3,-18.633333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.264">
+	<name>GRUB REEF(18077)</name>
+	<name>147.425</name>
+	<description>-18.633333</description>
+      <Point><coordinates>147.425,-18.633333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.265">
+	<name>LODESTONE REEF</name>
+	<name>147.1</name>
+	<description>-18.7</description>
+      <Point><coordinates>147.1,-18.7</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.266">
+	<name>KEEPER REEF</name>
+	<name>147.266667</name>
+	<description>-18.75</description>
+      <Point><coordinates>147.266667,-18.75</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.267">
+	<name>CENTIPEDE REEF</name>
+	<name>147.541667</name>
+	<description>-18.725</description>
+      <Point><coordinates>147.541667,-18.725</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.268">
+	<name>LYNCHS REEF</name>
+	<name>147.708333</name>
+	<description>-18.775</description>
+      <Point><coordinates>147.708333,-18.775</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.269">
+	<name>WHEELER REEF</name>
+	<name>147.525</name>
+	<description>-18.808333</description>
+      <Point><coordinates>147.525,-18.808333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.270">
+	<name>DAVIES REEF</name>
+	<name>147.641667</name>
+	<description>-18.825</description>
+      <Point><coordinates>147.641667,-18.825</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.271">
+	<name>SAVILLE-KENT REEF</name>
+	<name>147.891667</name>
+	<description>-18.858333</description>
+      <Point><coordinates>147.891667,-18.858333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.272">
+	<name>(LITTLE) BROADHURST REEF</name>
+	<name>147.7</name>
+	<description>-18.966667</description>
+      <Point><coordinates>147.7,-18.966667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.273">
+	<name>18023S</name>
+	<name>146.975</name>
+	<description>-18.141667</description>
+      <Point><coordinates>146.975,-18.141667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.274">
+	<name>MYRMIDON REEF</name>
+	<name>147.391667</name>
+	<description>-18.266667</description>
+      <Point><coordinates>147.391667,-18.266667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.275">
+	<name>NEEDLE REEF</name>
+	<name>147.208333</name>
+	<description>-18.358333</description>
+      <Point><coordinates>147.208333,-18.358333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.276">
+	<name>DIP REEF</name>
+	<name>147.458333</name>
+	<description>-18.416667</description>
+      <Point><coordinates>147.458333,-18.416667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.277">
+	<name>FARADAY REEF</name>
+	<name>147.358333</name>
+	<description>-18.425</description>
+      <Point><coordinates>147.358333,-18.425</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.278">
+	<name>COIL REEF</name>
+	<name>147.516667</name>
+	<description>-18.441667</description>
+      <Point><coordinates>147.516667,-18.441667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.279">
+	<name>KNIFE REEF</name>
+	<name>147.558333</name>
+	<description>-18.583333</description>
+      <Point><coordinates>147.558333,-18.583333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.280">
+	<name>FORK REEF</name>
+	<name>147.558333</name>
+	<description>-18.616667</description>
+      <Point><coordinates>147.558333,-18.616667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.281">
+	<name>CHICKEN REEF</name>
+	<name>147.708333</name>
+	<description>-18.658333</description>
+      <Point><coordinates>147.708333,-18.658333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.282">
+	<name>HAYMAN ISLAND REEF</name>
+	<name>148.891667</name>
+	<description>-20.066667</description>
+      <Point><coordinates>148.891667,-20.066667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.283">
+	<name>LANGFORD-BIRD REEF</name>
+	<name>148.875</name>
+	<description>-20.091667</description>
+      <Point><coordinates>148.875,-20.091667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.284">
+	<name>BORDER ISLAND REEF (NO 1)</name>
+	<name>149.025</name>
+	<description>-20.175</description>
+      <Point><coordinates>149.025,-20.175</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.285">
+	<name>OUTLIER REEF</name>
+	<name>149.358333</name>
+	<description>-19.55</description>
+      <Point><coordinates>149.358333,-19.55</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.286">
+	<name>19131S</name>
+	<name>149.366667</name>
+	<description>-19.766667</description>
+      <Point><coordinates>149.366667,-19.766667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.287">
+	<name>HARDY REEF</name>
+	<name>149.225</name>
+	<description>-19.758333</description>
+      <Point><coordinates>149.225,-19.758333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.288">
+	<name>BAIT REEF</name>
+	<name>149.075</name>
+	<description>-19.808333</description>
+      <Point><coordinates>149.075,-19.808333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.289">
+	<name>19138S</name>
+	<name>149.425</name>
+	<description>-19.808333</description>
+      <Point><coordinates>149.425,-19.808333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.290">
+	<name>PLASTER REEF</name>
+	<name>149.658333</name>
+	<description>-19.633333</description>
+      <Point><coordinates>149.658333,-19.633333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.291">
+	<name>CRAB REEF</name>
+	<name>149.708333</name>
+	<description>-19.725</description>
+      <Point><coordinates>149.708333,-19.725</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.292">
+	<name>NAPIER REEF</name>
+	<name>149.891667</name>
+	<description>-19.841667</description>
+      <Point><coordinates>149.891667,-19.841667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.293">
+	<name>20104S</name>
+	<name>149.683333</name>
+	<description>-20.033333</description>
+      <Point><coordinates>149.683333,-20.033333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.294">
+	<name>SLATE REEF</name>
+	<name>149.925</name>
+	<description>-19.666667</description>
+      <Point><coordinates>149.925,-19.666667</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.295">
+	<name>HYDE REEF</name>
+	<name>150.091667</name>
+	<description>-19.758333</description>
+      <Point><coordinates>150.091667,-19.758333</coordinates></Point>
+  </Placemark>
+  <Placemark id="reef_subset.296">
+	<name>REBE REEF</name>
+	<name>150.15</name>
+	<description>-19.808333</description>
+      <Point><coordinates>150.15,-19.808333</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
